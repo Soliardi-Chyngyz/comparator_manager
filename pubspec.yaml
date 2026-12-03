@@ -1,0 +1,11 @@
+name: comparator_manager
+description: Generic alphanumeric and diacritic-insensitive sorting helper.
+repository: https://github.com/Soliardi-Chyngyz/comparator_manager
+version: 0.1.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  diacritic: ^0.1.5
